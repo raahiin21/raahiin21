@@ -3,7 +3,7 @@
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&pause=1000&color=A9FFE2&center=true&width=435&lines=Hey%2C+Rahin+this+side!" alt="Typing SVG" /></a>
 
 <p align="center">
-  <img src="assets/github.gif" width="100%"  height="150" alt="Animated profile banner" />
+  <img src="assets/github.gif" width="100%"  height="250" alt="Animated profile banner" />
 </p>
 <p><b> CS Student</b> • <b>Aspiring Full-Stack Developer</b> • Exploring <b>UI/UX</b>, <b>AI</b> & <b>Machine Learning</p>
 
