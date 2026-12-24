@@ -5,7 +5,7 @@
 <p align="center">
   <img src="assets/github.gif" width="100%"  height="250" alt="Animated profile banner" />
 </p>
-<p><b> CS Student</b> • <b>Aspiring Full-Stack Developer</b> • Exploring <b>UI/UX</b>, <b>AI</b> & <b>Machine Learning</p>
+<p><b> CS Student</b> • <b> Full-Stack Developer and Designer</b> • Exploring <b> System Design </b>, <b>AI</b> & <b>Machine Learning, <b> CLI </b></p>
 
 </div>
 
