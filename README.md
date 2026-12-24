@@ -10,7 +10,7 @@
 </div>
 
 ---
-Working on solving problems which deserves our attention through creative design, practical tools/systems and logical solutions. Also exploring different sides of system developing, doing research and experiment to feed my curiosity.
+Working on solving problems which deserves our attention through creative design, practical tools/systems and logical solutions. Also exploring different sides of system development, doing research and experiment to feed my curiosity.
 
 interested in what’s underneath — how things work, why they work, and how they could work better. Not just how to use something, but why it behaves the way it does. 
 
