@@ -10,12 +10,9 @@
 </div>
 
 ---
+Working on solving problems which deserves our attention through creative design, practical tools/systems and logical solutions. Also exploring different sides of system developing, doing research and experiment to feed my curiosity.
 
-working on the problems that actually bother me and drawn to the kind of problems that quietly slow people down - Things that sit inside everyday work and make it smoother, even if they don’t get much attention.
-
-I like building at both ends: systems that actually solve the problem and become part of your workflow, and interfaces that feel intuitive enough to keep you using them without friction.
-
-interested in what’s underneath — the theory, the logic, and the reasoning behind things. Not just how to use something, but why it behaves the way it doe.
+interested in what’s underneath — how things work, why they work, and how they could work better. Not just how to use something, but why it behaves the way it does. 
 
 ---
 
